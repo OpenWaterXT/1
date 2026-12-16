@@ -1,8 +1,8 @@
 {
   "season": "S25",
   "label": "Summer Season 2025",
-  "captured_at": "2026-12-16T05:57:13.111770+00:00",
-  "records": 2501,
+  "captured_at": "2026-12-16T16:31:03.215147+00:00",
+  "records": 2502,
   "athletes": [
     {
       "sdms_id": "33729",
@@ -10649,10 +10649,10 @@
       "family_name": "Penafiel Ayala",
       "given_name": "Jeferson Gerardo",
       "gender": "M",
-      "s": "S11 S12",
-      "status": "R-2019 R-2027",
+      "s": "S12 S11",
+      "status": "R-2027 R-2019",
       "sb": "SB11 SB12",
-      "sm": "SM12 SM11",
+      "sm": "SM11 SM12",
       "exceptions": "T, B",
       "name": "Jeferson Gerardo Penafiel Ayala",
       "npc": "ECU",
@@ -14547,6 +14547,22 @@
       "season": "S25",
       "season_label": "Summer Season 2025",
       "athlete_id": "d957a3dfc62e7f7d"
+    },
+    {
+      "sdms_id": "6046",
+      "family_name": "Sors",
+      "given_name": "Tamas",
+      "gender": "M",
+      "s": "S9",
+      "status": "R",
+      "sb": "SB9",
+      "sm": "SM9",
+      "exceptions": "*, 1, 5",
+      "name": "Tamas Sors",
+      "npc": "HUN",
+      "season": "S25",
+      "season_label": "Summer Season 2025",
+      "athlete_id": "3e7174cad1b4d263"
     },
     {
       "sdms_id": "33682",
