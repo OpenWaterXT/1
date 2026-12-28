@@ -1,8 +1,8 @@
 {
   "season": "S25",
   "label": "Summer Season 2025",
-  "captured_at": "2026-12-28T11:16:31.051872+00:00",
-  "records": 2501,
+  "captured_at": "2026-12-28T21:30:52.554696+00:00",
+  "records": 2502,
   "athletes": [
     {
       "sdms_id": "33729",
@@ -10517,6 +10517,22 @@
       "athlete_id": "e59402b45fdc579f"
     },
     {
+      "sdms_id": "33225",
+      "family_name": "Lopez",
+      "given_name": "Patricio",
+      "gender": "M",
+      "s": "S4",
+      "status": "C",
+      "sb": "SB3",
+      "sm": "SM4",
+      "exceptions": "A, 12",
+      "name": "Patricio Lopez",
+      "npc": "DOM",
+      "season": "S25",
+      "season_label": "Summer Season 2025",
+      "athlete_id": "0b3b535891194065"
+    },
+    {
       "sdms_id": "66296",
       "family_name": "Sevastian",
       "given_name": "Jean",
@@ -10649,10 +10665,10 @@
       "family_name": "Penafiel Ayala",
       "given_name": "Jeferson Gerardo",
       "gender": "M",
-      "s": "S12 S11",
-      "status": "R-2027 R-2019",
+      "s": "S11 S12",
+      "status": "R-2019 R-2027",
       "sb": "SB12 SB11",
-      "sm": "SM11 SM12",
+      "sm": "SM12 SM11",
       "exceptions": "T, B",
       "name": "Jeferson Gerardo Penafiel Ayala",
       "npc": "ECU",
